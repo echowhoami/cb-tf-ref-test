@@ -1,3 +1,3 @@
 output "marker" {
-  value = "BASE"
+  value = "PAIR-B-HIDDEN"
 }
